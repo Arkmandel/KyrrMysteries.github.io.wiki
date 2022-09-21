@@ -10,7 +10,7 @@ Esta ficha é para qualquer jogador da Campanha *Mistérios dos Alterados*, e da
 Está ficha deve ser utilizada como uma ficha de personagem comum, podendo ser utilizada na ordem que você quiser para a criação do personagem. Está ficha possui eventos temporizados.
 
 ## O que está planejado para as futuras atualizações da ficha?
-A ficha na sua atual versão **v0.6** possui apenas a pagina inicial de personagem, contendo quase todas as informações mecânicas para a utilização da ficha em uma sessão de D&D, a partir desta versão será liberado o acesso à ficha para os jogadores, para que os mesmos possam sugerir melhorias a serem realizadas para facilitação do uso da ficha. Na versão **v0.65** está prevista a adição das caixas de *CA, Vida e Percepção Passiva*, e de *Testes de Morte, CD de Magias, e Bônus de Ataque de Magia.*
+A ficha na sua atual versão **v0.65** possui apenas a pagina inicial de personagem, contendo quase todas as informações mecânicas para a utilização da ficha em uma sessão de D&D, a partir desta versão será liberado o acesso à ficha para os jogadores, para que os mesmos possam sugerir melhorias a serem realizadas para facilitação do uso da ficha. Possui também as caixas de *CA, Vida Total, Vida Restante e Percepção Passiva*, e de *Testes de Morte, CD de Magias, e Bônus de Ataque de Magia.*
 
 Na versão **v0.7** está prevista a introdução dos campos de Equipamentos, Armas, Talentos, e Características de Classe e Raça.
 
