@@ -12,7 +12,9 @@ Está ficha deve ser utilizada como uma ficha de personagem comum, podendo ser u
 ## O que está planejado para as futuras atualizações da ficha?
 A ficha na sua atual versão **v0.65** possui apenas a pagina inicial de personagem, contendo quase todas as informações mecânicas para a utilização da ficha em uma sessão de D&D, já estando liberado o acesso à ficha para os jogadores fazerem experimentações e para que possam sugerir melhorias a serem realizadas para facilitação do uso da ficha. Possui também as caixas de *CA, Vida Total, Vida Restante e Percepção Passiva*, e de *Testes de Morte, CD de Magias, e Bônus de Ataque de Magia.*
 
-Na versão **v0.7** está prevista a introdução dos campos de Equipamentos, Armas, Talentos, e Características de Classe e Raça.
+Na versão **v0.7** está prevista a adição da pagina de Características do Personagem, e a página protótipo de Magias.
+
+Na versão **v0.9** está prevista a introdução dos campos de Equipamentos, Armas, Talentos, e Características de Classe e Raça. E a finalização da página de Magias.
 
 Na versão **v1.0** está prevista a conclusão primaria da ficha, contendo a página inicial finalizada, a página de características do personagem, e a página de magias para os personagens conjuradores e/ou possuidores de magias. Está também será a versão de lançamento da ficha para os jogadores utilizarem.
 
